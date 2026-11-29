@@ -10,8 +10,8 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 3,
-  "trending_adds_48h": 57148,
-  "trending_drops_48h": 102529,
+  "trending_adds_48h": 55244,
+  "trending_drops_48h": 104069,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },
@@ -26,26 +26,10 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 7,
-  "trending_adds_48h": 52074,
+  "trending_adds_48h": 46845,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-18 12:01"
- },
- {
-  "id": "12491",
-  "name": "Corey Kiner",
-  "pos": "RB",
-  "team": "NE",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 1,
-  "trending_adds_48h": 33822,
-  "trending_drops_48h": 72408,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-11-27 06:46"
  },
  {
   "id": "BAL",
@@ -171,9 +155,25 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 76400,
+  "trending_drops_48h": 76432,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
+ },
+ {
+  "id": "12491",
+  "name": "Corey Kiner",
+  "pos": "RB",
+  "team": "NE",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 1,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 71232,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-11-27 06:46"
  },
  {
   "id": "11199",
@@ -315,7 +315,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 94600,
+  "trending_drops_48h": 89528,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:16"
  },
@@ -331,7 +331,7 @@
   "depth_chart_order": 1,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 59652,
+  "trending_drops_48h": 58680,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  }
