@@ -10,8 +10,8 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 3,
-  "trending_adds_48h": 49504,
-  "trending_drops_48h": 105462,
+  "trending_adds_48h": 48958,
+  "trending_drops_48h": 109270,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 7,
-  "trending_adds_48h": 42489,
+  "trending_adds_48h": 43659,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-18 12:01"
@@ -42,8 +42,8 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 38832,
-  "trending_drops_48h": 53652,
+  "trending_adds_48h": 38928,
+  "trending_drops_48h": 56724,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  },
@@ -171,7 +171,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 71504,
+  "trending_drops_48h": 72560,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -187,7 +187,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 67848,
+  "trending_drops_48h": 68946,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -248,7 +248,7 @@
   "injury_body_part": "Hamstring",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 3,
+  "depth_chart_order": 4,
   "years_exp": 6,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
@@ -347,7 +347,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 66888,
+  "trending_drops_48h": 65360,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:16"
  }
