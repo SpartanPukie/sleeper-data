@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-11-30 00:01",
+  "ts": 1795996875.438,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Cade Otton",
+    "pos": "TE",
+    "to": "Blackdickerhurts"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-11-29 10:47",
   "ts": 1795949243.356,
   "type": "free_agent",
