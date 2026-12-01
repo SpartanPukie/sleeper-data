@@ -1,21 +1,5 @@
 [
  {
-  "id": "6130",
-  "name": "Devin Singletary",
-  "pos": "RB",
-  "team": "NYG",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 7,
-  "trending_adds_48h": 60048,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-11-18 12:01"
- },
- {
   "id": "13294",
   "name": "Makai Lemon",
   "pos": "WR",
@@ -26,10 +10,26 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 0,
-  "trending_adds_48h": 57116,
+  "trending_adds_48h": 70696,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
+ },
+ {
+  "id": "6130",
+  "name": "Devin Singletary",
+  "pos": "RB",
+  "team": "NYG",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 7,
+  "trending_adds_48h": 68931,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-11-18 12:01"
  },
  {
   "id": "BAL",
@@ -155,7 +155,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 86104,
+  "trending_drops_48h": 94776,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -171,7 +171,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 82098,
+  "trending_drops_48h": 89148,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -331,7 +331,7 @@
   "depth_chart_order": 1,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 73986,
+  "trending_drops_48h": 82602,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  },
@@ -347,7 +347,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 154028,
+  "trending_drops_48h": 171696,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  }
