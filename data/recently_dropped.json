@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 0,
-  "trending_adds_48h": 106740,
+  "trending_adds_48h": 126760,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 7,
-  "trending_adds_48h": 82836,
+  "trending_adds_48h": 88677,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-18 12:01"
@@ -42,10 +42,42 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 65304,
+  "trending_adds_48h": 88332,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-19 16:06"
+ },
+ {
+  "id": "13269",
+  "name": "Fernando Mendoza",
+  "pos": "QB",
+  "team": "LV",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 0,
+  "trending_adds_48h": 64640,
+  "trending_drops_48h": 152448,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 13:13"
+ },
+ {
+  "id": "DET",
+  "name": "Detroit Lions",
+  "pos": "DEF",
+  "team": "DET",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 62055,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-11-24 11:22"
  },
  {
   "id": "BAL",
@@ -62,22 +94,6 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-19 16:01"
- },
- {
-  "id": "DET",
-  "name": "Detroit Lions",
-  "pos": "DEF",
-  "team": "DET",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": null,
-  "years_exp": null,
-  "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-11-24 11:22"
  },
  {
   "id": "KC",
@@ -123,7 +139,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 107260,
+  "trending_drops_48h": 138950,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 12:21"
  },
@@ -187,7 +203,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 114832,
+  "trending_drops_48h": 127960,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -203,7 +219,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 109212,
+  "trending_drops_48h": 122106,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -352,6 +368,22 @@
   "dropped_utc": "2026-11-26 23:37"
  },
  {
+  "id": "11610",
+  "name": "Malik Washington",
+  "pos": "WR",
+  "team": "MIA",
+  "injury_status": "Out",
+  "injury_body_part": "Knee",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 2,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 455520,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 13:14"
+ },
+ {
   "id": "9502",
   "name": "Tank Dell",
   "pos": "WR",
@@ -379,7 +411,7 @@
   "depth_chart_order": 1,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 104802,
+  "trending_drops_48h": 118212,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  },
@@ -395,7 +427,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 213794,
+  "trending_drops_48h": 240254,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  }
