@@ -10,26 +10,10 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 0,
-  "trending_adds_48h": 126760,
+  "trending_adds_48h": 145980,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
- },
- {
-  "id": "6130",
-  "name": "Devin Singletary",
-  "pos": "RB",
-  "team": "NYG",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 7,
-  "trending_adds_48h": 88677,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-11-18 12:01"
  },
  {
   "id": "4039",
@@ -42,26 +26,26 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 88332,
+  "trending_adds_48h": 109578,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-19 16:06"
  },
  {
-  "id": "13269",
-  "name": "Fernando Mendoza",
-  "pos": "QB",
-  "team": "LV",
+  "id": "6130",
+  "name": "Devin Singletary",
+  "pos": "RB",
+  "team": "NYG",
   "injury_status": null,
   "injury_body_part": null,
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 0,
-  "trending_adds_48h": 64640,
-  "trending_drops_48h": 152448,
-  "status_in_league": "waivers",
-  "dropped_utc": "2026-12-01 13:13"
+  "depth_chart_order": 2,
+  "years_exp": 7,
+  "trending_adds_48h": 93528,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-11-18 12:01"
  },
  {
   "id": "DET",
@@ -74,10 +58,26 @@
   "practice": null,
   "depth_chart_order": null,
   "years_exp": null,
-  "trending_adds_48h": 62055,
+  "trending_adds_48h": 78066,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-24 11:22"
+ },
+ {
+  "id": "13269",
+  "name": "Fernando Mendoza",
+  "pos": "QB",
+  "team": "LV",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 0,
+  "trending_adds_48h": 64160,
+  "trending_drops_48h": 166000,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 13:13"
  },
  {
   "id": "BAL",
@@ -139,7 +139,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 138950,
+  "trending_drops_48h": 167210,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 12:21"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 127960,
+  "trending_drops_48h": 138248,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -219,7 +219,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 122106,
+  "trending_drops_48h": 132846,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -379,7 +379,7 @@
   "depth_chart_order": 2,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 455520,
+  "trending_drops_48h": 522064,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -411,7 +411,7 @@
   "depth_chart_order": 1,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 118212,
+  "trending_drops_48h": 128892,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  },
@@ -427,7 +427,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 240254,
+  "trending_drops_48h": 263746,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  }
