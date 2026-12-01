@@ -1,5 +1,50 @@
 [
  {
+  "when_utc": "2026-12-01 12:21",
+  "ts": 1796127703.042,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Jason Sanders",
+    "pos": "K",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-01 12:21",
+  "ts": 1796127681.775,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Pat Freiermuth",
+    "pos": "TE",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-01 12:20",
+  "ts": 1796127630.407,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Saquon Barkley",
+    "pos": "RB",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-11-30 01:52",
   "ts": 1796003553.63,
   "type": "free_agent",

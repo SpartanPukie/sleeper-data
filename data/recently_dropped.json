@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 0,
-  "trending_adds_48h": 94168,
+  "trending_adds_48h": 106740,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 7,
-  "trending_adds_48h": 77589,
+  "trending_adds_48h": 82836,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-18 12:01"
@@ -42,7 +42,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 51888,
+  "trending_adds_48h": 65304,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-19 16:06"
@@ -112,6 +112,22 @@
   "dropped_utc": "2026-11-18 12:02"
  },
  {
+  "id": "5119",
+  "name": "Jason Sanders",
+  "pos": "K",
+  "team": "NYJ",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 8,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 107260,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 12:21"
+ },
+ {
   "id": "9228",
   "name": "Bryce Young",
   "pos": "QB",
@@ -171,7 +187,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 106184,
+  "trending_drops_48h": 114832,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -187,7 +203,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 99936,
+  "trending_drops_48h": 109212,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -240,6 +256,22 @@
   "dropped_utc": "2026-11-18 12:02"
  },
  {
+  "id": "4866",
+  "name": "Saquon Barkley",
+  "pos": "RB",
+  "team": "PHI",
+  "injury_status": "Questionable",
+  "injury_body_part": "Neck",
+  "injury_notes": "Stinger",
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 8,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 12:20"
+ },
+ {
   "id": "7002",
   "name": "Juwan Johnson",
   "pos": "TE",
@@ -252,8 +284,24 @@
   "years_exp": 6,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
-  "status_in_league": "waivers",
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-11-29 10:45"
+ },
+ {
+  "id": "7600",
+  "name": "Pat Freiermuth",
+  "pos": "TE",
+  "team": "PIT",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 5,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-01 12:21"
  },
  {
   "id": "5859",
@@ -331,7 +379,7 @@
   "depth_chart_order": 1,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 95724,
+  "trending_drops_48h": 104802,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:09"
  },
@@ -347,7 +395,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 196385,
+  "trending_drops_48h": 213794,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  }
