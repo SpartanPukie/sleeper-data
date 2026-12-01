@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-01 20:22",
+  "ts": 1796156554.903,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Tyler Shough",
+    "pos": "QB",
+    "from": "Blackdickerhurts"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-01 13:14",
   "ts": 1796130897.445,
   "type": "free_agent",
