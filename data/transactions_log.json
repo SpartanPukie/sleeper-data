@@ -1,5 +1,71 @@
 [
  {
+  "when_utc": "2026-12-02 13:29",
+  "ts": 1796218152.477,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Demarcus Robinson",
+    "pos": "WR",
+    "from": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 13:28",
+  "ts": 1796218086.742,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Konata Mumpfield",
+    "pos": "WR",
+    "to": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 13:27",
+  "ts": 1796218021.026,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Malachi Fields",
+    "pos": "WR",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Xavier Worthy",
+    "pos": "WR",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 13:20",
+  "ts": 1796217637.257,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Michael Penix Jr.",
+    "pos": "QB",
+    "to": "Blackdickerhurts"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-02 12:04",
   "ts": 1796213073.423,
   "type": "free_agent",
