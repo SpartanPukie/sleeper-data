@@ -1,5 +1,41 @@
 [
  {
+  "when_utc": "2026-12-02 12:04",
+  "ts": 1796213073.423,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Elic Ayomanor",
+    "pos": "WR",
+    "from": "Njigbas in London"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 11:45",
+  "ts": 1796211935.333,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Dominic Zvada",
+    "pos": "K",
+    "to": "Sweetcocks"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Keon Coleman",
+    "pos": "WR",
+    "from": "Sweetcocks"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-02 08:10",
   "ts": 1796199001.878,
   "type": "waiver",

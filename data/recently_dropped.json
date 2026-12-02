@@ -27,7 +27,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 537368,
+  "trending_drops_48h": 566772,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -43,7 +43,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 332280,
+  "trending_drops_48h": 360860,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 12:21"
  },
@@ -75,7 +75,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 249000,
+  "trending_drops_48h": 260736,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 13:13"
  },
@@ -139,7 +139,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 999816,
+  "trending_drops_48h": 1056536,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -155,7 +155,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 233112,
+  "trending_drops_48h": 248088,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -171,7 +171,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 225276,
+  "trending_drops_48h": 237714,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -251,7 +251,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 367326,
+  "trending_drops_48h": 387945,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -320,6 +320,38 @@
   "dropped_utc": "2026-11-27 00:00"
  },
  {
+  "id": "12499",
+  "name": "Elic Ayomanor",
+  "pos": "WR",
+  "team": "TEN",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 1,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-02 12:04"
+ },
+ {
+  "id": "11637",
+  "name": "Keon Coleman",
+  "pos": "WR",
+  "team": "BUF",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 2,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-02 11:45"
+ },
+ {
   "id": "11610",
   "name": "Malik Washington",
   "pos": "WR",
@@ -331,7 +363,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 987312,
+  "trending_drops_48h": 1026272,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -347,7 +379,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 508816,
+  "trending_drops_48h": 537456,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -379,7 +411,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 440594,
+  "trending_drops_48h": 465682,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  }
