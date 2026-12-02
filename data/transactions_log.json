@@ -1,5 +1,344 @@
 [
  {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Joe Milton",
+    "pos": "QB",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [
+   {
+    "player": "J.J. McCarthy",
+    "pos": "QB",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Cam Ward",
+    "pos": "QB",
+    "to": "Sweetcocks"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Bryce Young",
+    "pos": "QB",
+    "to": "Sweetcocks"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Antonio Williams",
+    "pos": "WR",
+    "from": "Sweetcocks"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Trey Smack",
+    "pos": "K",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Cooper Kupp",
+    "pos": "WR",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Makai Lemon",
+    "pos": "WR",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Cam Ward",
+    "pos": "QB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Jacoby Brissett",
+    "pos": "QB",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Sam Roush",
+    "pos": "TE",
+    "to": "NotASerialKillr"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "San Francisco 49ers",
+    "pos": "DEF",
+    "to": "NotASerialKillr"
+   }
+  ],
+  "drops": [
+   {
+    "player": "New York Giants",
+    "pos": "DEF",
+    "from": "NotASerialKillr"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Sam Darnold",
+    "pos": "QB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Bo Nix",
+    "pos": "QB",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Cincinnati Bengals",
+    "pos": "DEF",
+    "to": "Blackdickerhurts"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Mike Gesicki",
+    "pos": "TE",
+    "from": "Blackdickerhurts"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Emeka Egbuka",
+    "pos": "WR",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Sam Roush",
+    "pos": "TE",
+    "to": "HellenKeller"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Mark Andrews",
+    "pos": "TE",
+    "from": "HellenKeller"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Tre Tucker",
+    "pos": "WR",
+    "to": "Blackdickerhurts"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Ryan Flournoy",
+    "pos": "WR",
+    "from": "Blackdickerhurts"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 08:10",
+  "ts": 1796199001.878,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Greg Dulcich",
+    "pos": "TE",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-02 07:17",
+  "ts": 1796195869.48,
+  "type": "trade",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Keon Coleman",
+    "pos": "WR",
+    "to": "Sweetcocks"
+   },
+   {
+    "player": "Derrick Henry",
+    "pos": "RB",
+    "to": "Sweetcocks"
+   },
+   {
+    "player": "Rico Dowdle",
+    "pos": "RB",
+    "to": "willy2602"
+   },
+   {
+    "player": "Jaylen Waddle",
+    "pos": "WR",
+    "to": "willy2602"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Keon Coleman",
+    "pos": "WR",
+    "from": "willy2602"
+   },
+   {
+    "player": "Derrick Henry",
+    "pos": "RB",
+    "from": "willy2602"
+   },
+   {
+    "player": "Rico Dowdle",
+    "pos": "RB",
+    "from": "Sweetcocks"
+   },
+   {
+    "player": "Jaylen Waddle",
+    "pos": "WR",
+    "from": "Sweetcocks"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-01 20:22",
   "ts": 1796156554.903,
   "type": "free_agent",
@@ -370,352 +709,6 @@
     "player": "Tank Dell",
     "pos": "WR",
     "from": "Njigbas in London"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-25 08:09",
-  "ts": 1795594153.162,
-  "type": "waiver",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Jacoby Brissett",
-    "pos": "QB",
-    "to": "Likely to Chase Brown DK"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Bryce Young",
-    "pos": "QB",
-    "from": "Likely to Chase Brown DK"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-25 08:09",
-  "ts": 1795594153.162,
-  "type": "waiver",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Antonio Williams",
-    "pos": "WR",
-    "to": "Sweetcocks"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Tre Tucker",
-    "pos": "WR",
-    "from": "Sweetcocks"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-25 08:09",
-  "ts": 1795594153.162,
-  "type": "waiver",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Chimere Dike",
-    "pos": "WR",
-    "to": "NotASerialKillr"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Makai Lemon",
-    "pos": "WR",
-    "from": "NotASerialKillr"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-24 11:22",
-  "ts": 1795519343.558,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [],
-  "drops": [
-   {
-    "player": "Detroit Lions",
-    "pos": "DEF",
-    "from": "HellenKeller"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-21 03:39",
-  "ts": 1795232353.644,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Bryce Young",
-    "pos": "QB",
-    "to": "Likely to Chase Brown DK"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Drake Maye",
-    "pos": "QB",
-    "from": "Likely to Chase Brown DK"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-20 08:49",
-  "ts": 1795164556.179,
-  "type": "trade",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Jalen Coker",
-    "pos": "WR",
-    "to": "Brrrrrrrrrrrrrrrrrrrt"
-   },
-   {
-    "player": "Jared Goff",
-    "pos": "QB",
-    "to": "Football team."
-   }
-  ],
-  "drops": [
-   {
-    "player": "Jalen Coker",
-    "pos": "WR",
-    "from": "Football team."
-   },
-   {
-    "player": "Jared Goff",
-    "pos": "QB",
-    "from": "Brrrrrrrrrrrrrrrrrrrt"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-20 07:19",
-  "ts": 1795159152.841,
-  "type": "waiver",
-  "status": "failed",
-  "adds": [
-   {
-    "player": "Cincinnati Bengals",
-    "pos": "DEF",
-    "to": "Blackdickerhurts"
-   }
-  ],
-  "drops": [],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-19 20:53",
-  "ts": 1795121584.749,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Xavier Hutchinson",
-    "pos": "WR",
-    "to": "Blackdickerhurts"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Antonio Williams",
-    "pos": "WR",
-    "from": "Blackdickerhurts"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-19 20:48",
-  "ts": 1795121320.522,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Mike Gesicki",
-    "pos": "TE",
-    "to": "Blackdickerhurts"
-   }
-  ],
-  "drops": [],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-19 20:15",
-  "ts": 1795119333.423,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Jason Sanders",
-    "pos": "K",
-    "to": "HellenKeller"
-   }
-  ],
-  "drops": [
-   {
-    "player": "DeMario Douglas",
-    "pos": "WR",
-    "from": "HellenKeller"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-19 16:06",
-  "ts": 1795104384.349,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Chris Godwin Jr.",
-    "pos": "WR",
-    "to": "Blackdickerhurts"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Cooper Kupp",
-    "pos": "WR",
-    "from": "Blackdickerhurts"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-19 16:01",
-  "ts": 1795104097.419,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [],
-  "drops": [
-   {
-    "player": "Baltimore Ravens",
-    "pos": "DEF",
-    "from": "Blackdickerhurts"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 12:03",
-  "ts": 1795003402.441,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Denver Broncos",
-    "pos": "DEF",
-    "to": "willy2602"
-   }
-  ],
-  "drops": [],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 12:02",
-  "ts": 1795003373.646,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [],
-  "drops": [
-   {
-    "player": "Kaleb Johnson",
-    "pos": "RB",
-    "from": "willy2602"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 12:02",
-  "ts": 1795003333.082,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Drew Stevens",
-    "pos": "K",
-    "to": "NotASerialKillr"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Jason Myers",
-    "pos": "K",
-    "from": "NotASerialKillr"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 12:01",
-  "ts": 1795003303.39,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [],
-  "drops": [
-   {
-    "player": "Devin Singletary",
-    "pos": "RB",
-    "from": "HellenKeller"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 11:53",
-  "ts": 1795002823.19,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Michael Mayer",
-    "pos": "TE",
-    "to": "Brrrrrrrrrrrrrrrrrrrt"
-   }
-  ],
-  "drops": [
-   {
-    "player": "Dylan Sampson",
-    "pos": "RB",
-    "from": "Brrrrrrrrrrrrrrrrrrrt"
-   }
-  ],
-  "waiver_bid": null
- },
- {
-  "when_utc": "2026-11-18 11:20",
-  "ts": 1795000858.204,
-  "type": "free_agent",
-  "status": "complete",
-  "adds": [
-   {
-    "player": "Bo Nix",
-    "pos": "QB",
-    "to": "Likely to Chase Brown DK"
-   }
-  ],
-  "drops": [
-   {
-    "player": "A.J. Brown",
-    "pos": "WR",
-    "from": "Likely to Chase Brown DK"
    }
   ],
   "waiver_bid": null
