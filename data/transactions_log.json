@@ -1,5 +1,71 @@
 [
  {
+  "when_utc": "2026-12-03 11:30",
+  "ts": 1796297400.984,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Saquon Barkley",
+    "pos": "RB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-03 11:30",
+  "ts": 1796297400.984,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Saquon Barkley",
+    "pos": "RB",
+    "to": "Njigbas in London"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-03 11:30",
+  "ts": 1796297400.984,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Saquon Barkley",
+    "pos": "RB",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-03 11:30",
+  "ts": 1796297400.984,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Saquon Barkley",
+    "pos": "RB",
+    "to": "willy2602"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Green Bay Packers",
+    "pos": "DEF",
+    "from": "willy2602"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-02 13:29",
   "ts": 1796218152.477,
   "type": "free_agent",
