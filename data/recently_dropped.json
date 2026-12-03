@@ -27,7 +27,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 680568,
+  "trending_drops_48h": 664584,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -43,7 +43,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 510325,
+  "trending_drops_48h": 501480,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 12:21"
  },
@@ -75,7 +75,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 303968,
+  "trending_drops_48h": 296808,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 13:13"
  },
@@ -139,7 +139,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 1365008,
+  "trending_drops_48h": 1362928,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -155,7 +155,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 356024,
+  "trending_drops_48h": 354608,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -171,7 +171,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 312096,
+  "trending_drops_48h": 309390,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -251,7 +251,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 503046,
+  "trending_drops_48h": 495018,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -379,7 +379,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 1121656,
+  "trending_drops_48h": 1095280,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -395,7 +395,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 679440,
+  "trending_drops_48h": 670648,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -427,7 +427,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 571893,
+  "trending_drops_48h": 564242,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },
