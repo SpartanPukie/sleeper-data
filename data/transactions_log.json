@@ -1,5 +1,41 @@
 [
  {
+  "when_utc": "2026-12-03 15:33",
+  "ts": 1796312029.05,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Kenny Gainwell",
+    "pos": "RB",
+    "from": "Blackdickerhurts"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-03 15:31",
+  "ts": 1796311911.106,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Tampa Bay Buccaneers",
+    "pos": "DEF",
+    "to": "Football team."
+   }
+  ],
+  "drops": [
+   {
+    "player": "Houston Texans",
+    "pos": "DEF",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-03 11:30",
   "ts": 1796297400.984,
   "type": "waiver",
