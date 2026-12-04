@@ -1,5 +1,62 @@
 [
  {
+  "when_utc": "2026-12-04 21:01",
+  "ts": 1796418068.04,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Bo Nix",
+    "pos": "QB",
+    "to": "Nixdicker"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Spencer Rattler",
+    "pos": "QB",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-04 20:59",
+  "ts": 1796417985.692,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Spencer Rattler",
+    "pos": "QB",
+    "to": "Nixdicker"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-04 20:50",
+  "ts": 1796417459.727,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Ameer Abdullah",
+    "pos": "RB",
+    "to": "Njigbas in London"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Braelon Allen",
+    "pos": "RB",
+    "from": "Njigbas in London"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-03 15:33",
   "ts": 1796312029.05,
   "type": "free_agent",
@@ -9,7 +66,7 @@
    {
     "player": "Kenny Gainwell",
     "pos": "RB",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -161,7 +218,7 @@
    {
     "player": "Michael Penix Jr.",
     "pos": "QB",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [],
@@ -392,14 +449,14 @@
    {
     "player": "Cincinnati Bengals",
     "pos": "DEF",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [
    {
     "player": "Mike Gesicki",
     "pos": "TE",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -464,14 +521,14 @@
    {
     "player": "Tre Tucker",
     "pos": "WR",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [
    {
     "player": "Ryan Flournoy",
     "pos": "WR",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -552,7 +609,7 @@
    {
     "player": "Tyler Shough",
     "pos": "QB",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -656,7 +713,7 @@
    {
     "player": "Cade Otton",
     "pos": "TE",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [],
@@ -707,7 +764,7 @@
    {
     "player": "Dylan Sampson",
     "pos": "RB",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [],
@@ -723,7 +780,7 @@
    {
     "player": "Corey Kiner",
     "pos": "RB",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -737,14 +794,14 @@
    {
     "player": "DeMario Douglas",
     "pos": "WR",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [
    {
     "player": "Ashton Dulin",
     "pos": "WR",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
@@ -758,14 +815,14 @@
    {
     "player": "Ashton Dulin",
     "pos": "WR",
-    "to": "Blackdickerhurts"
+    "to": "Nixdicker"
    }
   ],
   "drops": [
    {
     "player": "Xavier Hutchinson",
     "pos": "WR",
-    "from": "Blackdickerhurts"
+    "from": "Nixdicker"
    }
   ],
   "waiver_bid": null
