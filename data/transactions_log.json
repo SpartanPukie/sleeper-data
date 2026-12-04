@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-04 22:00",
+  "ts": 1796421652.658,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Devin Singletary",
+    "pos": "RB",
+    "to": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-04 21:01",
   "ts": 1796418068.04,
   "type": "free_agent",
