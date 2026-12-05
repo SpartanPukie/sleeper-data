@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 174252,
+  "trending_adds_48h": 175704,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 120008,
+  "trending_adds_48h": 114056,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-04 21:01"
@@ -42,10 +42,26 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 3,
-  "trending_adds_48h": 60320,
+  "trending_adds_48h": 58088,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 08:16"
+ },
+ {
+  "id": "11637",
+  "name": "Keon Coleman",
+  "pos": "WR",
+  "team": "BUF",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 2,
+  "trending_adds_48h": 56898,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-02 11:45"
  },
  {
   "id": "GB",
@@ -107,7 +123,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 83036,
+  "trending_drops_48h": 77064,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -123,7 +139,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 123820,
+  "trending_drops_48h": 115385,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 12:21"
  },
@@ -203,7 +219,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 195520,
+  "trending_drops_48h": 184704,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -219,7 +235,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 138600,
+  "trending_drops_48h": 133192,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -251,7 +267,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 99096,
+  "trending_drops_48h": 95400,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -299,7 +315,7 @@
   "depth_chart_order": 4,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 225952,
+  "trending_drops_48h": 213656,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -331,7 +347,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 134622,
+  "trending_drops_48h": 127233,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -416,22 +432,6 @@
   "dropped_utc": "2026-12-02 13:29"
  },
  {
-  "id": "11637",
-  "name": "Keon Coleman",
-  "pos": "WR",
-  "team": "BUF",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 3,
-  "years_exp": 2,
-  "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-02 11:45"
- },
- {
   "id": "11610",
   "name": "Malik Washington",
   "pos": "WR",
@@ -443,7 +443,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 210744,
+  "trending_drops_48h": 198088,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -459,7 +459,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 150368,
+  "trending_drops_48h": 141976,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -475,7 +475,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 131502,
+  "trending_drops_48h": 126336,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },
