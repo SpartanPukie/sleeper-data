@@ -1,5 +1,35 @@
 [
  {
+  "when_utc": "2026-12-06 17:16",
+  "ts": 1796577392.671,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Green Bay Packers",
+    "pos": "DEF",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-06 17:15",
+  "ts": 1796577352.846,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Tank Dell",
+    "pos": "WR",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-06 14:23",
   "ts": 1796566985.855,
   "type": "free_agent",
