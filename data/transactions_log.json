@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-06 14:23",
+  "ts": 1796566985.855,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Tank Dell",
+    "pos": "WR",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-04 22:00",
   "ts": 1796421652.658,
   "type": "free_agent",
