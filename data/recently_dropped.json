@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 108748,
+  "trending_adds_48h": 106312,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 75928,
+  "trending_adds_48h": 75200,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -42,8 +42,8 @@
   "practice": null,
   "depth_chart_order": 3,
   "years_exp": 2,
-  "trending_adds_48h": 73544,
-  "trending_drops_48h": 125168,
+  "trending_adds_48h": 74088,
+  "trending_drops_48h": 125888,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -56,10 +56,10 @@
   "injury_body_part": "Coach's Decision",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 3,
+  "depth_chart_order": 8,
   "years_exp": 2,
-  "trending_adds_48h": 69102,
-  "trending_drops_48h": 140769,
+  "trending_adds_48h": 68607,
+  "trending_drops_48h": 141885,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 11:45"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 150928,
+  "trending_drops_48h": 150792,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -219,7 +219,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 145072,
+  "trending_drops_48h": 146320,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -251,7 +251,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 102492,
+  "trending_drops_48h": 102768,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -299,7 +299,7 @@
   "depth_chart_order": 4,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 166104,
+  "trending_drops_48h": 165120,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -331,7 +331,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 117396,
+  "trending_drops_48h": 117045,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -356,8 +356,8 @@
   "name": "Pat Freiermuth",
   "pos": "TE",
   "team": "PIT",
-  "injury_status": "Questionable",
-  "injury_body_part": "Illness",
+  "injury_status": null,
+  "injury_body_part": null,
   "injury_notes": null,
   "practice": null,
   "depth_chart_order": 1,
@@ -427,7 +427,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 168720,
+  "trending_drops_48h": 168152,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -443,7 +443,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 89448,
+  "trending_drops_48h": 90688,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-06 17:15"
  },
@@ -459,7 +459,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 132881,
+  "trending_drops_48h": 131432,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },
