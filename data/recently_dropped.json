@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 97656,
+  "trending_adds_48h": 94548,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
@@ -26,8 +26,8 @@
   "practice": null,
   "depth_chart_order": 3,
   "years_exp": 2,
-  "trending_adds_48h": 73832,
-  "trending_drops_48h": 124704,
+  "trending_adds_48h": 73624,
+  "trending_drops_48h": 124384,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -42,7 +42,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 72496,
+  "trending_adds_48h": 71512,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -58,8 +58,8 @@
   "practice": null,
   "depth_chart_order": 3,
   "years_exp": 2,
-  "trending_adds_48h": 66798,
-  "trending_drops_48h": 143082,
+  "trending_adds_48h": 66069,
+  "trending_drops_48h": 143595,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 11:45"
  },
@@ -78,6 +78,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:31"
+ },
+ {
+  "id": "IND",
+  "name": "Indianapolis Colts",
+  "pos": "DEF",
+  "team": "IND",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-07 12:59"
  },
  {
   "id": "KC",
@@ -203,7 +219,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 147280,
+  "trending_drops_48h": 146632,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -219,7 +235,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 145000,
+  "trending_drops_48h": 144616,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -251,7 +267,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 102036,
+  "trending_drops_48h": 101790,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -299,7 +315,7 @@
   "depth_chart_order": 4,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 159824,
+  "trending_drops_48h": 158320,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -331,7 +347,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 114525,
+  "trending_drops_48h": 113859,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -427,7 +443,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 164200,
+  "trending_drops_48h": 163024,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -443,7 +459,7 @@
   "depth_chart_order": 2,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 91080,
+  "trending_drops_48h": 91048,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-06 17:15"
  },
@@ -459,7 +475,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 126322,
+  "trending_drops_48h": 124656,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-26 23:59"
  },

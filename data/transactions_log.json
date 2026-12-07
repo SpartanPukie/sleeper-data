@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-07 12:59",
+  "ts": 1796648393.653,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Indianapolis Colts",
+    "pos": "DEF",
+    "from": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-06 17:16",
   "ts": 1796577392.671,
   "type": "free_agent",
