@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-08 11:45",
+  "ts": 1796730304.468,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Dominic Zvada",
+    "pos": "K",
+    "from": "Sweetcocks"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-07 12:59",
   "ts": 1796648393.653,
   "type": "free_agent",
