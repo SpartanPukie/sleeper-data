@@ -1,5 +1,35 @@
 [
  {
+  "when_utc": "2026-12-08 15:27",
+  "ts": 1796743650.4,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Green Bay Packers",
+    "pos": "DEF",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-08 15:24",
+  "ts": 1796743451.151,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Sam Darnold",
+    "pos": "QB",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-08 11:45",
   "ts": 1796730304.468,
   "type": "free_agent",

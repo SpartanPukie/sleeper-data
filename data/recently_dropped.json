@@ -10,10 +10,26 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 0,
-  "trending_adds_48h": 146832,
+  "trending_adds_48h": 169920,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:13"
+ },
+ {
+  "id": "GB",
+  "name": "Green Bay Packers",
+  "pos": "DEF",
+  "team": "GB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-08 15:27"
  },
  {
   "id": "HOU",
@@ -160,6 +176,22 @@
   "dropped_utc": "2026-11-25 21:11"
  },
  {
+  "id": "4943",
+  "name": "Sam Darnold",
+  "pos": "QB",
+  "team": "SEA",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 8,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 119148,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-08 15:24"
+ },
+ {
   "id": "11562",
   "name": "Spencer Rattler",
   "pos": "QB",
@@ -187,7 +219,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 138616,
+  "trending_drops_48h": 139296,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -203,7 +235,7 @@
   "depth_chart_order": 3,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 158384,
+  "trending_drops_48h": 161600,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -235,7 +267,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 104994,
+  "trending_drops_48h": 106632,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -283,7 +315,7 @@
   "depth_chart_order": 4,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 121224,
+  "trending_drops_48h": 118280,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -427,7 +459,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 169839,
+  "trending_drops_48h": 173781,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 11:45"
  },
@@ -443,7 +475,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 128496,
+  "trending_drops_48h": 125008,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -459,7 +491,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 160352,
+  "trending_drops_48h": 167344,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -475,7 +507,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 123032,
+  "trending_drops_48h": 127088,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-06 17:15"
  },
