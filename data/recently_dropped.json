@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 0,
-  "trending_adds_48h": 169920,
+  "trending_adds_48h": 195728,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:13"
@@ -176,6 +176,22 @@
   "dropped_utc": "2026-11-25 21:11"
  },
  {
+  "id": "11559",
+  "name": "Michael Penix Jr.",
+  "pos": "QB",
+  "team": "ATL",
+  "injury_status": "Out",
+  "injury_body_part": "Shoulder",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 2,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-08 16:42"
+ },
+ {
   "id": "4943",
   "name": "Sam Darnold",
   "pos": "QB",
@@ -187,7 +203,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 119148,
+  "trending_drops_48h": 130809,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-08 15:24"
  },
@@ -219,7 +235,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 139296,
+  "trending_drops_48h": 139240,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 20:22"
  },
@@ -235,7 +251,7 @@
   "depth_chart_order": 3,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 161600,
+  "trending_drops_48h": 164696,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-25 10:16"
  },
@@ -267,7 +283,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 106632,
+  "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-11-27 06:46"
  },
@@ -315,7 +331,7 @@
   "depth_chart_order": 4,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 118280,
+  "trending_drops_48h": 113640,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -459,7 +475,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 173781,
+  "trending_drops_48h": 177615,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 11:45"
  },
@@ -475,7 +491,7 @@
   "depth_chart_order": 7,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 125008,
+  "trending_drops_48h": 120224,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-01 13:14"
  },
@@ -491,7 +507,7 @@
   "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 167344,
+  "trending_drops_48h": 174880,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 08:10"
  },
@@ -507,7 +523,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 127088,
+  "trending_drops_48h": 132312,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-06 17:15"
  },
