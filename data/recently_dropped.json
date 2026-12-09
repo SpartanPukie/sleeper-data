@@ -1,5 +1,21 @@
 [
  {
+  "id": "10213",
+  "name": "Tre Tucker",
+  "pos": "WR",
+  "team": "LV",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 3,
+  "trending_adds_48h": 118698,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-09 13:06"
+ },
+ {
   "id": "11562",
   "name": "Spencer Rattler",
   "pos": "QB",
@@ -10,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 70800,
+  "trending_adds_48h": 76168,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -59,7 +75,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 180160,
+  "trending_drops_48h": 195625,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:31"
  },
@@ -76,7 +92,7 @@
   "years_exp": null,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
-  "status_in_league": "waivers",
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-12-07 12:59"
  },
  {
@@ -94,6 +110,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-08 11:45"
+ },
+ {
+  "id": "11557",
+  "name": "Joe Milton",
+  "pos": "QB",
+  "team": "PHI",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 2,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 265656,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-09 13:11"
  },
  {
   "id": "11559",
@@ -123,7 +155,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 264003,
+  "trending_drops_48h": 280776,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-08 15:24"
  },
@@ -171,7 +203,7 @@
   "depth_chart_order": 2,
   "years_exp": 6,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 167525,
+  "trending_drops_48h": 176775,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 08:09"
  },

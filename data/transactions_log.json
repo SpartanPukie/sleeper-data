@@ -1,5 +1,35 @@
 [
  {
+  "when_utc": "2026-12-09 13:11",
+  "ts": 1796821861.265,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Joe Milton",
+    "pos": "QB",
+    "from": "1986 Challenger incident"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-09 13:06",
+  "ts": 1796821599.482,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Tre Tucker",
+    "pos": "WR",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-09 08:09",
   "ts": 1796803788.509,
   "type": "waiver",
