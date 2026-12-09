@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 140094,
+  "trending_adds_48h": 145728,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 88768,
+  "trending_adds_48h": 91512,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -75,7 +75,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 214055,
+  "trending_drops_48h": 218495,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:31"
  },
@@ -123,7 +123,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 283384,
+  "trending_drops_48h": 286604,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -155,7 +155,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 303453,
+  "trending_drops_48h": 308004,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-08 15:24"
  },
@@ -174,6 +174,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 20:50"
+ },
+ {
+  "id": "5892",
+  "name": "David Montgomery",
+  "pos": "RB",
+  "team": "HOU",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 7,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 381558,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-09 18:05"
  },
  {
   "id": "7567",
@@ -203,7 +219,7 @@
   "depth_chart_order": 2,
   "years_exp": 6,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 188855,
+  "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 08:09"
  },
@@ -219,7 +235,7 @@
   "depth_chart_order": 3,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
+  "trending_drops_48h": 191817,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 08:09"
  },
