@@ -1,5 +1,26 @@
 [
  {
+  "when_utc": "2026-12-10 20:30",
+  "ts": 1796934641.714,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "to": "willy2602"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Germie Bernard",
+    "pos": "WR",
+    "from": "willy2602"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-09 18:05",
   "ts": 1796839539.159,
   "type": "free_agent",

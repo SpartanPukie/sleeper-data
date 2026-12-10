@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 155664,
+  "trending_adds_48h": 155760,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 88576,
+  "trending_adds_48h": 88744,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -75,7 +75,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 176260,
+  "trending_drops_48h": 172915,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:31"
  },
@@ -123,7 +123,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 210312,
+  "trending_drops_48h": 206420,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -155,7 +155,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 218232,
+  "trending_drops_48h": 213771,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-08 15:24"
  },
@@ -187,7 +187,7 @@
   "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 719976,
+  "trending_drops_48h": 729210,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 18:05"
  },
@@ -270,6 +270,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
+ },
+ {
+  "id": "13274",
+  "name": "Germie Bernard",
+  "pos": "WR",
+  "team": "PIT",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 0,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-10 20:30"
  },
  {
   "id": "11637",
