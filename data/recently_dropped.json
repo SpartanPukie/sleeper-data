@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 165960,
+  "trending_adds_48h": 158580,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 96328,
+  "trending_adds_48h": 91416,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -75,7 +75,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 200085,
+  "trending_drops_48h": 185540,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:31"
  },
@@ -123,7 +123,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 241156,
+  "trending_drops_48h": 222852,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -136,11 +136,11 @@
   "injury_body_part": "Shoulder",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "years_exp": 2,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
-  "status_in_league": "waivers",
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-12-08 16:42"
  },
  {
@@ -155,7 +155,7 @@
   "depth_chart_order": 1,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 253869,
+  "trending_drops_48h": 232482,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-08 15:24"
  },
@@ -184,10 +184,10 @@
   "injury_body_part": "Foot",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 1,
+  "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 693324,
+  "trending_drops_48h": 707292,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-09 18:05"
  },
@@ -200,7 +200,7 @@
   "injury_body_part": "Shoulder",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 4,
+  "depth_chart_order": 5,
   "years_exp": 5,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
