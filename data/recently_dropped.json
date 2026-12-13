@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 133842,
+  "trending_adds_48h": 137316,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,26 +26,10 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 35584,
+  "trending_adds_48h": 37856,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
- },
- {
-  "id": "12499",
-  "name": "Elic Ayomanor",
-  "pos": "WR",
-  "team": "TEN",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 1,
-  "trending_adds_48h": 32692,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-02 12:04"
  },
  {
   "id": "CIN",
@@ -203,7 +187,7 @@
   "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 175008,
+  "trending_drops_48h": 168774,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
@@ -219,7 +203,7 @@
   "depth_chart_order": 5,
   "years_exp": 5,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 68304,
+  "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-03 15:33"
  },
@@ -251,7 +235,7 @@
   "depth_chart_order": 3,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 75555,
+  "trending_drops_48h": 74466,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 08:09"
  },
@@ -270,6 +254,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 13:29"
+ },
+ {
+  "id": "12499",
+  "name": "Elic Ayomanor",
+  "pos": "WR",
+  "team": "TEN",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 1,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-02 12:04"
  },
  {
   "id": "13274",
