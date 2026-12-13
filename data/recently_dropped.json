@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 64974,
+  "trending_adds_48h": 61956,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 23992,
+  "trending_adds_48h": 21496,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
@@ -42,26 +42,10 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 18560,
+  "trending_adds_48h": 18624,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
- },
- {
-  "id": "11557",
-  "name": "Joe Milton",
-  "pos": "QB",
-  "team": "PHI",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 2,
-  "trending_adds_48h": 17852,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-09 13:11"
  },
  {
   "id": "CIN",
@@ -144,6 +128,22 @@
   "dropped_utc": "2026-12-08 11:45"
  },
  {
+  "id": "11557",
+  "name": "Joe Milton",
+  "pos": "QB",
+  "team": "PHI",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 2,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-09 13:11"
+ },
+ {
   "id": "11559",
   "name": "Michael Penix Jr.",
   "pos": "QB",
@@ -203,7 +203,7 @@
   "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 126366,
+  "trending_drops_48h": 109284,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
