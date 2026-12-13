@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 65508,
+  "trending_adds_48h": 64974,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,26 +26,10 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 24760,
+  "trending_adds_48h": 23992,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
- },
- {
-  "id": "11557",
-  "name": "Joe Milton",
-  "pos": "QB",
-  "team": "PHI",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 2,
-  "trending_adds_48h": 18312,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-09 13:11"
  },
  {
   "id": "12499",
@@ -58,10 +42,26 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 18176,
+  "trending_adds_48h": 18560,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-02 12:04"
+ },
+ {
+  "id": "11557",
+  "name": "Joe Milton",
+  "pos": "QB",
+  "team": "PHI",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 2,
+  "trending_adds_48h": 17852,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-09 13:11"
  },
  {
   "id": "CIN",
@@ -203,7 +203,7 @@
   "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 133194,
+  "trending_drops_48h": 126366,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
@@ -251,7 +251,7 @@
   "depth_chart_order": 3,
   "years_exp": 8,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 38682,
+  "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 08:09"
  },
