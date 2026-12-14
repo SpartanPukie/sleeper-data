@@ -1,5 +1,20 @@
 [
  {
+  "when_utc": "2026-12-14 13:28",
+  "ts": 1797254912.789,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Chris Rodriguez Jr.",
+    "pos": "RB",
+    "from": "Big Benny Yahu"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-10 20:30",
   "ts": 1796934641.714,
   "type": "free_agent",
