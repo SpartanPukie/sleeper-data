@@ -29,7 +29,8 @@ jobs:
           get() { curl -fsS --retry 3 --retry-delay 5 "$API/$1" -o "$2"; }
 
           get "state/nfl"                         data/state.json
-          WEEK=$(jq -r '.display_week // .week' data/state.json)
+          WEEK=$(jq -r '.week' data/state.json)
+          SEASON=$(jq -r '.season' data/state.json)
           echo "Week $WEEK"
 
           get "league/$LEAGUE_ID"                 data/league.json
@@ -45,6 +46,8 @@ jobs:
           fi
           get "players/nfl/trending/add?lookback_hours=48&limit=50"  data/trending_add.json
           get "players/nfl/trending/drop?lookback_hours=48&limit=30" data/trending_drop.json
+          # NFL schedule (used to tell which players are locked on waivers after their game starts)
+          get "schedule/nfl/regular/$SEASON" data/schedule.json || echo "[]" > data/schedule.json
 
           # Full player database is ~5 MB: refresh about once an hour.
           if [ ! -f data/players.json ] || [ "$(date -u +%M)" \< "15" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -117,16 +120,44 @@ jobs:
                   if pid not in (t.get("adds") or {}) and ts > recently_dropped.get(pid, 0):
                       recently_dropped[pid] = ts
 
+          # Game lock: once a player's NFL game kicks off he sits on waivers until the
+          # next weekly waiver run (Wednesday ~08:00 UTC). Teams whose game started since
+          # the last run are locked.
+          try:
+              schedule = load("schedule.json")
+          except Exception:
+              schedule = []
+          nowdt = datetime.now(timezone.utc)
+          last_run = (nowdt - timedelta(days=(nowdt.weekday() - 2) % 7)).replace(hour=8, minute=0, second=0, microsecond=0)
+          if last_run > nowdt:
+              last_run -= timedelta(days=7)
+          locked_teams = set()
+          for g in schedule if isinstance(schedule, list) else []:
+              if g.get("status") not in ("in_game", "complete"):
+                  continue
+              try:
+                  gdate = datetime.strptime(g.get("date", ""), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+              except ValueError:
+                  continue
+              if gdate >= last_run.replace(hour=0):
+                  locked_teams.update({g.get("home"), g.get("away")})
+
           avail = []
           for pid, p in players.items():
               if pid in rostered or p.get("pos") not in ("QB", "RB", "WR", "TE", "K", "DEF"):
                   continue
               dropped = recently_dropped.get(pid)
-              on_waivers = bool(dropped and now - dropped < clear_days * 86400)
+              team_of = pid if p.get("pos") == "DEF" else p.get("team")
+              if dropped and now - dropped < clear_days * 86400:
+                  status = "waivers"
+              elif team_of in locked_teams:
+                  status = "waivers_game_lock"
+              else:
+                  status = "free_agent"
               avail.append({
                   "id": pid, **p,
                   "trending_adds_48h": trend_add.get(pid, 0), "trending_drops_48h": trend_drop.get(pid, 0),
-                  "status_in_league": "waivers" if on_waivers else "free_agent",
+                  "status_in_league": status,
                   "dropped_utc": datetime.fromtimestamp(dropped, timezone.utc).strftime("%Y-%m-%d %H:%M") if dropped else None,
               })
           avail.sort(key=lambda x: (-x["trending_adds_48h"], x["pos"] or "", x["name"]))
