@@ -10,26 +10,10 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 122058,
+  "trending_adds_48h": 122406,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
- },
- {
-  "id": "10219",
-  "name": "Chris Rodriguez Jr.",
-  "pos": "RB",
-  "team": "JAX",
-  "injury_status": "Out",
-  "injury_body_part": "Coach's Decision",
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 3,
-  "trending_adds_48h": 69075,
-  "trending_drops_48h": 350982,
-  "status_in_league": "waivers",
-  "dropped_utc": "2026-12-14 13:28"
  },
  {
   "id": "11562",
@@ -42,10 +26,26 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 2,
-  "trending_adds_48h": 66600,
+  "trending_adds_48h": 69440,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-04 21:01"
+ },
+ {
+  "id": "10219",
+  "name": "Chris Rodriguez Jr.",
+  "pos": "RB",
+  "team": "JAX",
+  "injury_status": "Out",
+  "injury_body_part": "Coach's Decision",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 3,
+  "trending_adds_48h": 68427,
+  "trending_drops_48h": 369621,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-14 13:28"
  },
  {
   "id": "CIN",
@@ -139,7 +139,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 108296,
+  "trending_drops_48h": 112092,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 3,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 136698,
+  "trending_drops_48h": 134298,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
