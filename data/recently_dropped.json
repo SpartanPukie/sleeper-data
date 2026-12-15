@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 120096,
+  "trending_adds_48h": 119580,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
@@ -26,8 +26,8 @@
   "practice": null,
   "depth_chart_order": 5,
   "years_exp": 3,
-  "trending_adds_48h": 65889,
-  "trending_drops_48h": 400122,
+  "trending_adds_48h": 65142,
+  "trending_drops_48h": 408141,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-14 13:28"
  },
@@ -43,7 +43,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 126816,
+  "trending_drops_48h": 132072,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -59,7 +59,7 @@
   "depth_chart_order": 4,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 133086,
+  "trending_drops_48h": 132072,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
