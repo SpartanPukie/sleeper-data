@@ -1,5 +1,26 @@
 [
  {
+  "when_utc": "2026-12-16 17:48",
+  "ts": 1797443303.103,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Shedeur Sanders",
+    "pos": "QB",
+    "to": "Football team."
+   }
+  ],
+  "drops": [
+   {
+    "player": "Matthew Stafford",
+    "pos": "QB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-16 13:24",
   "ts": 1797427473.858,
   "type": "free_agent",

@@ -1,5 +1,21 @@
 [
  {
+  "id": "421",
+  "name": "Matthew Stafford",
+  "pos": "QB",
+  "team": "LAR",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 17,
+  "trending_adds_48h": 141570,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-16 17:48"
+ },
+ {
   "id": "4147",
   "name": "Samaje Perine",
   "pos": "RB",
@@ -10,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 79884,
+  "trending_adds_48h": 82040,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:24"
@@ -27,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 365316,
+  "trending_drops_48h": 372744,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -59,7 +75,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 319516,
+  "trending_drops_48h": 323244,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -107,7 +123,7 @@
   "depth_chart_order": 5,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 1072737,
+  "trending_drops_48h": 1092078,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-14 13:28"
  },
@@ -155,7 +171,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 296506,
+  "trending_drops_48h": 300433,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:11"
  },
