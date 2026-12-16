@@ -1,5 +1,71 @@
 [
  {
+  "when_utc": "2026-12-16 08:09",
+  "ts": 1797408554.027,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Green Bay Packers",
+    "pos": "DEF",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-16 08:09",
+  "ts": 1797408554.027,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Justin Herbert",
+    "pos": "QB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Malik Willis",
+    "pos": "QB",
+    "from": "Likely to Chase Brown DK"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-16 08:09",
+  "ts": 1797408554.027,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-16 08:09",
+  "ts": 1797408554.027,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Sam Darnold",
+    "pos": "QB",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-16 07:17",
   "ts": 1797405422.644,
   "type": "trade",

@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 3,
-  "trending_adds_48h": 51900,
+  "trending_adds_48h": 53346,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:06"
@@ -27,9 +27,25 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 254324,
+  "trending_drops_48h": 262332,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
+ },
+ {
+  "id": "8161",
+  "name": "Malik Willis",
+  "pos": "QB",
+  "team": "MIA",
+  "injury_status": "IR",
+  "injury_body_part": "Groin",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 4,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-16 08:09"
  },
  {
   "id": "10219",
@@ -43,7 +59,7 @@
   "depth_chart_order": 5,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 792648,
+  "trending_drops_48h": 824733,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-14 13:28"
  },
