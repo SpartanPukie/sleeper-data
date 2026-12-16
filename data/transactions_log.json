@@ -1,5 +1,26 @@
 [
  {
+  "when_utc": "2026-12-16 07:17",
+  "ts": 1797405422.644,
+  "type": "trade",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Jordyn Tyson",
+    "pos": "WR",
+    "to": "Nixdicker"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Jordyn Tyson",
+    "pos": "WR",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-14 13:28",
   "ts": 1797254912.789,
   "type": "free_agent",
