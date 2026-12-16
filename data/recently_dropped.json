@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 17,
-  "trending_adds_48h": 158544,
+  "trending_adds_48h": 160110,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 17:48"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 89768,
+  "trending_adds_48h": 90340,
   "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:24"
@@ -43,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 402630,
+  "trending_drops_48h": 405804,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -75,7 +75,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 339500,
+  "trending_drops_48h": 340660,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -123,7 +123,7 @@
   "depth_chart_order": 5,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 1166571,
+  "trending_drops_48h": 1173852,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-14 13:28"
  },
@@ -148,8 +148,8 @@
   "name": "Greg Dulcich",
   "pos": "TE",
   "team": "MIA",
-  "injury_status": null,
-  "injury_body_part": null,
+  "injury_status": "Questionable",
+  "injury_body_part": "Ankle",
   "injury_notes": null,
   "practice": null,
   "depth_chart_order": 1,
@@ -171,7 +171,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 315742,
+  "trending_drops_48h": 316736,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-16 13:11"
  },
