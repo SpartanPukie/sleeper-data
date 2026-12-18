@@ -1,5 +1,35 @@
 [
  {
+  "when_utc": "2026-12-18 16:47",
+  "ts": 1797612427.994,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Bucky Irving",
+    "pos": "RB",
+    "from": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-18 16:46",
+  "ts": 1797612414.3,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Tucker Kraft",
+    "pos": "TE",
+    "from": "Brrrrrrrrrrrrrrrrrrrt"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-16 17:48",
   "ts": 1797443303.103,
   "type": "free_agent",
