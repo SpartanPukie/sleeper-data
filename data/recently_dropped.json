@@ -10,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 17,
-  "trending_adds_48h": 95355,
+  "trending_adds_48h": 89730,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 17:48"
@@ -26,7 +26,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 0,
-  "trending_adds_48h": 31324,
+  "trending_adds_48h": 28520,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:12"
@@ -43,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 110646,
+  "trending_drops_48h": 101832,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -59,7 +59,7 @@
   "depth_chart_order": 1,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 79796,
+  "trending_drops_48h": 72940,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 13:11"
  },
@@ -88,7 +88,7 @@
   "injury_body_part": "Groin",
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 2,
+  "depth_chart_order": 1,
   "years_exp": 4,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
@@ -123,7 +123,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 229626,
+  "trending_drops_48h": 210897,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-14 13:28"
  },
@@ -139,7 +139,7 @@
   "depth_chart_order": 3,
   "years_exp": 7,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 52614,
+  "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-09 18:05"
  },
@@ -187,7 +187,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 71666,
+  "trending_drops_48h": 65898,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 134984,
+  "trending_drops_48h": 123160,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-18 16:46"
  },
