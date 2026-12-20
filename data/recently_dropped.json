@@ -1,21 +1,5 @@
 [
  {
-  "id": "421",
-  "name": "Matthew Stafford",
-  "pos": "QB",
-  "team": "LAR",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 17,
-  "trending_adds_48h": 62253,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-16 17:48"
- },
- {
   "id": "13545",
   "name": "Trey Smack",
   "pos": "K",
@@ -26,10 +10,26 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 0,
-  "trending_adds_48h": 21060,
+  "trending_adds_48h": 51464,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:12"
+ },
+ {
+  "id": "421",
+  "name": "Matthew Stafford",
+  "pos": "QB",
+  "team": "LAR",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 17,
+  "trending_adds_48h": 48429,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-16 17:48"
  },
  {
   "id": "8161",
@@ -42,7 +42,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 4,
-  "trending_adds_48h": 19068,
+  "trending_adds_48h": 22946,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 08:09"
@@ -59,7 +59,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 69258,
+  "trending_drops_48h": 76404,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -96,22 +96,6 @@
   "dropped_utc": "2026-12-16 13:23"
  },
  {
-  "id": "11584",
-  "name": "Bucky Irving",
-  "pos": "RB",
-  "team": "TB",
-  "injury_status": "Out",
-  "injury_body_part": "Ankle",
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 5,
-  "years_exp": 2,
-  "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
-  "status_in_league": "waivers",
-  "dropped_utc": "2026-12-18 16:47"
- },
- {
   "id": "10219",
   "name": "Chris Rodriguez Jr.",
   "pos": "RB",
@@ -123,7 +107,7 @@
   "depth_chart_order": 3,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 138069,
+  "trending_drops_48h": 146115,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-14 13:28"
  },
@@ -144,6 +128,22 @@
   "dropped_utc": "2026-12-09 18:05"
  },
  {
+  "id": "8205",
+  "name": "Isiah Pacheco",
+  "pos": "RB",
+  "team": "DET",
+  "injury_status": "Out",
+  "injury_body_part": "Ankle",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 4,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 269856,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-20 17:23"
+ },
+ {
   "id": "4147",
   "name": "Samaje Perine",
   "pos": "RB",
@@ -155,7 +155,7 @@
   "depth_chart_order": 2,
   "years_exp": 9,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 48716,
+  "trending_drops_48h": 54284,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:24"
  },
@@ -187,7 +187,7 @@
   "depth_chart_order": 1,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 41671,
+  "trending_drops_48h": 38115,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -203,8 +203,8 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 68104,
-  "status_in_league": "waivers",
+  "trending_drops_48h": 78040,
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-12-18 16:46"
  },
  {

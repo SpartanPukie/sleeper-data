@@ -1,5 +1,41 @@
 [
  {
+  "when_utc": "2026-12-20 17:23",
+  "ts": 1797787427.313,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Bucky Irving",
+    "pos": "RB",
+    "to": "Nixdicker"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Isiah Pacheco",
+    "pos": "RB",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-20 15:49",
+  "ts": 1797781788.535,
+  "type": "waiver",
+  "status": "failed",
+  "adds": [
+   {
+    "player": "Bucky Irving",
+    "pos": "RB",
+    "to": "Likely to Chase Brown DK"
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-18 16:47",
   "ts": 1797612427.994,
   "type": "free_agent",
