@@ -10,26 +10,10 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 9,
-  "trending_adds_48h": 39596,
+  "trending_adds_48h": 128940,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:24"
- },
- {
-  "id": "13545",
-  "name": "Trey Smack",
-  "pos": "K",
-  "team": "GB",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 0,
-  "trending_adds_48h": 37240,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-16 13:12"
  },
  {
   "id": "JAX",
@@ -46,6 +30,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
+ },
+ {
+  "id": "13545",
+  "name": "Trey Smack",
+  "pos": "K",
+  "team": "GB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 0,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-16 13:12"
  },
  {
   "id": "6797",
@@ -75,7 +75,7 @@
   "depth_chart_order": 1,
   "years_exp": 17,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 45432,
+  "trending_drops_48h": 67455,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 17:48"
  },
@@ -91,8 +91,8 @@
   "depth_chart_order": 3,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 161832,
-  "status_in_league": "waivers",
+  "trending_drops_48h": 181352,
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-12-20 17:23"
  },
  {
@@ -120,7 +120,7 @@
   "injury_body_part": null,
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 1,
+  "depth_chart_order": 2,
   "years_exp": 0,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
@@ -139,7 +139,7 @@
   "depth_chart_order": 4,
   "years_exp": 3,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 45604,
+  "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-18 16:46"
  },
@@ -168,7 +168,7 @@
   "injury_body_part": null,
   "injury_notes": null,
   "practice": null,
-  "depth_chart_order": 2,
+  "depth_chart_order": 3,
   "years_exp": 0,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
