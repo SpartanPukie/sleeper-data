@@ -1,5 +1,47 @@
 [
  {
+  "when_utc": "2026-12-23 12:48",
+  "ts": 1798030094.646,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Baltimore Ravens",
+    "pos": "DEF",
+    "to": "NotASerialKillr"
+   }
+  ],
+  "drops": [
+   {
+    "player": "San Francisco 49ers",
+    "pos": "DEF",
+    "from": "NotASerialKillr"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-23 12:46",
+  "ts": 1798029995.622,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Chase McLaughlin",
+    "pos": "K",
+    "to": "NotASerialKillr"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Drew Stevens",
+    "pos": "K",
+    "from": "NotASerialKillr"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-23 09:16",
   "ts": 1798017381.912,
   "type": "free_agent",
