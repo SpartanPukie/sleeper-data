@@ -11,7 +11,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 143172,
+  "trending_drops_48h": 148091,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-23 08:10"
  },
@@ -30,6 +30,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
+ },
+ {
+  "id": "KC",
+  "name": "Kansas City Chiefs",
+  "pos": "DEF",
+  "team": "KC",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-24 00:48"
  },
  {
   "id": "SF",
@@ -59,7 +75,7 @@
   "depth_chart_order": 2,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 166328,
+  "trending_drops_48h": 174844,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-23 12:46"
  },
@@ -128,22 +144,6 @@
   "dropped_utc": "2026-12-23 08:10"
  },
  {
-  "id": "6797",
-  "name": "Justin Herbert",
-  "pos": "QB",
-  "team": "LAC",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 1,
-  "years_exp": 6,
-  "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-16 13:23"
- },
- {
   "id": "421",
   "name": "Matthew Stafford",
   "pos": "QB",
@@ -155,9 +155,25 @@
   "depth_chart_order": 1,
   "years_exp": 17,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 182250,
+  "trending_drops_48h": 195282,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 17:48"
+ },
+ {
+  "id": "4943",
+  "name": "Sam Darnold",
+  "pos": "QB",
+  "team": "SEA",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 8,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-24 00:42"
  },
  {
   "id": "2359",
@@ -187,9 +203,25 @@
   "depth_chart_order": 3,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 397632,
+  "trending_drops_48h": 409512,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-20 17:23"
+ },
+ {
+  "id": "12787",
+  "name": "Josh Williams",
+  "pos": "RB",
+  "team": "TB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 1,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 909693,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-24 01:13"
  },
  {
   "id": "11729",
@@ -203,7 +235,7 @@
   "depth_chart_order": 2,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 321146,
+  "trending_drops_48h": 331247,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-23 08:10"
  },
@@ -251,7 +283,7 @@
   "depth_chart_order": 2,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 140140,
+  "trending_drops_48h": 147868,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -288,6 +320,22 @@
   "dropped_utc": "2026-12-16 13:03"
  },
  {
+  "id": "4039",
+  "name": "Cooper Kupp",
+  "pos": "WR",
+  "team": "SEA",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 9,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-24 01:07"
+ },
+ {
   "id": "13394",
   "name": "Josh Cameron",
   "pos": "WR",
@@ -318,5 +366,21 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:13"
+ },
+ {
+  "id": "10218",
+  "name": "Xavier Hutchinson",
+  "pos": "WR",
+  "team": "HOU",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 3,
+  "years_exp": 3,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 150549,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-24 01:07"
  }
 ]

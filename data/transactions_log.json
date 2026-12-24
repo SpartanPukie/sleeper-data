@@ -1,5 +1,110 @@
 [
  {
+  "when_utc": "2026-12-24 01:13",
+  "ts": 1798074801.385,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Spencer Rattler",
+    "pos": "QB",
+    "to": "1986 Challenger incident"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Josh Williams",
+    "pos": "RB",
+    "from": "1986 Challenger incident"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-24 01:07",
+  "ts": 1798074465.608,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Juwan Johnson",
+    "pos": "TE",
+    "to": "1986 Challenger incident"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Cooper Kupp",
+    "pos": "WR",
+    "from": "1986 Challenger incident"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-24 01:07",
+  "ts": 1798074440.482,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Tank Bigsby",
+    "pos": "RB",
+    "to": "1986 Challenger incident"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Xavier Hutchinson",
+    "pos": "WR",
+    "from": "1986 Challenger incident"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-24 00:48",
+  "ts": 1798073288.784,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Los Angeles Chargers",
+    "pos": "DEF",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Kansas City Chiefs",
+    "pos": "DEF",
+    "from": "Big Benny Yahu"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2026-12-24 00:42",
+  "ts": 1798072966.302,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Justin Herbert",
+    "pos": "QB",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Sam Darnold",
+    "pos": "QB",
+    "from": "Big Benny Yahu"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-23 12:48",
   "ts": 1798030094.646,
   "type": "free_agent",
