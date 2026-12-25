@@ -1,5 +1,26 @@
 [
  {
+  "when_utc": "2026-12-25 01:00",
+  "ts": 1798160431.808,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Brian Robinson Jr.",
+    "pos": "RB",
+    "to": "Football team."
+   }
+  ],
+  "drops": [
+   {
+    "player": "Shedeur Sanders",
+    "pos": "QB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-24 01:13",
   "ts": 1798074801.385,
   "type": "free_agent",
