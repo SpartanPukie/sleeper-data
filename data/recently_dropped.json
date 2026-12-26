@@ -1,5 +1,21 @@
 [
  {
+  "id": "12787",
+  "name": "Josh Williams",
+  "pos": "RB",
+  "team": "TB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 1,
+  "trending_adds_48h": 29700,
+  "trending_drops_48h": 229527,
+  "status_in_league": "free_agent",
+  "dropped_utc": "2026-12-24 01:13"
+ },
+ {
   "id": "GB",
   "name": "Green Bay Packers",
   "pos": "DEF",
@@ -27,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 83532,
+  "trending_drops_48h": 76014,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -75,7 +91,7 @@
   "depth_chart_order": 2,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 97854,
+  "trending_drops_48h": 87526,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-23 12:46"
  },
@@ -155,7 +171,7 @@
   "depth_chart_order": 1,
   "years_exp": 17,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 116091,
+  "trending_drops_48h": 105345,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 17:48"
  },
@@ -187,7 +203,7 @@
   "depth_chart_order": 1,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 99904,
+  "trending_drops_48h": 90208,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-25 01:00"
  },
@@ -235,25 +251,9 @@
   "depth_chart_order": 3,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 184232,
+  "trending_drops_48h": 166920,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-20 17:23"
- },
- {
-  "id": "12787",
-  "name": "Josh Williams",
-  "pos": "RB",
-  "team": "TB",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 1,
-  "trending_adds_48h": 0,
-  "trending_drops_48h": 255528,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-24 01:13"
  },
  {
   "id": "11729",
@@ -267,7 +267,7 @@
   "depth_chart_order": 2,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 161504,
+  "trending_drops_48h": 147301,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-23 08:10"
  },
