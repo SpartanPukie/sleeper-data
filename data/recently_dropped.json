@@ -10,8 +10,8 @@
   "practice": null,
   "depth_chart_order": 2,
   "years_exp": 1,
-  "trending_adds_48h": 37035,
-  "trending_drops_48h": 147186,
+  "trending_adds_48h": 37755,
+  "trending_drops_48h": 138528,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 01:13"
  },
@@ -43,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 0,
+  "trending_drops_48h": 47532,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 13:11"
  },
@@ -91,7 +91,7 @@
   "depth_chart_order": 2,
   "years_exp": 0,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 55888,
+  "trending_drops_48h": 49458,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-23 12:46"
  },
@@ -171,7 +171,7 @@
   "depth_chart_order": 1,
   "years_exp": 17,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 65520,
+  "trending_drops_48h": 60120,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-16 17:48"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 1,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 60640,
+  "trending_drops_48h": 56632,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-25 01:00"
  },
@@ -236,7 +236,7 @@
   "years_exp": 2,
   "trending_adds_48h": 0,
   "trending_drops_48h": 0,
-  "status_in_league": "waivers",
+  "status_in_league": "free_agent",
   "dropped_utc": "2026-12-25 07:55"
  },
  {
@@ -251,7 +251,7 @@
   "depth_chart_order": 3,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 110432,
+  "trending_drops_48h": 104848,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-20 17:23"
  },
@@ -267,7 +267,7 @@
   "depth_chart_order": 2,
   "years_exp": 2,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 100142,
+  "trending_drops_48h": 94892,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-23 08:10"
  },
@@ -286,6 +286,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-23 09:16"
+ },
+ {
+  "id": "8111",
+  "name": "Cade Otton",
+  "pos": "TE",
+  "team": "TB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 4,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 86352,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-27 04:04"
  },
  {
   "id": "8172",
