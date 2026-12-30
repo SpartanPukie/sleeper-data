@@ -1,21 +1,5 @@
 [
  {
-  "id": "SF",
-  "name": "San Francisco 49ers",
-  "pos": "DEF",
-  "team": "SF",
-  "injury_status": null,
-  "injury_body_part": null,
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": null,
-  "years_exp": null,
-  "trending_adds_48h": 115155,
-  "trending_drops_48h": 0,
-  "status_in_league": "free_agent",
-  "dropped_utc": "2026-12-23 12:48"
- },
- {
   "id": "12524",
   "name": "Shedeur Sanders",
   "pos": "QB",
@@ -26,7 +10,7 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 1,
-  "trending_adds_48h": 51160,
+  "trending_adds_48h": 69032,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-25 01:00"
@@ -46,6 +30,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 00:48"
+ },
+ {
+  "id": "TB",
+  "name": "Tampa Bay Buccaneers",
+  "pos": "DEF",
+  "team": "TB",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 317190,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-30 08:09"
  },
  {
   "id": "13968",
@@ -107,9 +107,41 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 169029,
+  "trending_drops_48h": 201384,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 01:13"
+ },
+ {
+  "id": "8150",
+  "name": "Kyren Williams",
+  "pos": "RB",
+  "team": "LAR",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 4,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-30 08:09"
+ },
+ {
+  "id": "4866",
+  "name": "Saquon Barkley",
+  "pos": "RB",
+  "team": "PHI",
+  "injury_status": "IR",
+  "injury_body_part": "Neck",
+  "injury_notes": "Stinger",
+  "practice": null,
+  "depth_chart_order": 4,
+  "years_exp": 8,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-30 08:09"
  },
  {
   "id": "12474",
@@ -158,6 +190,22 @@
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 01:07"
+ },
+ {
+  "id": "2449",
+  "name": "Stefon Diggs",
+  "pos": "WR",
+  "team": "WAS",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 1,
+  "years_exp": 11,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-30 08:09"
  },
  {
   "id": "10218",
