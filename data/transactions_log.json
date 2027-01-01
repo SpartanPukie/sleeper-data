@@ -1,5 +1,26 @@
 [
  {
+  "when_utc": "2026-12-31 22:31",
+  "ts": 1798756302.437,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Cincinnati Bengals",
+    "pos": "DEF",
+    "to": "Big Benny Yahu"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Los Angeles Chargers",
+    "pos": "DEF",
+    "from": "Big Benny Yahu"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-31 01:19",
   "ts": 1798679953.673,
   "type": "free_agent",

@@ -10,10 +10,26 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 1,
-  "trending_adds_48h": 111144,
+  "trending_adds_48h": 107976,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-25 01:00"
+ },
+ {
+  "id": "LAC",
+  "name": "Los Angeles Chargers",
+  "pos": "DEF",
+  "team": "LAC",
+  "injury_status": null,
+  "injury_body_part": null,
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": null,
+  "years_exp": null,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 0,
+  "status_in_league": "waivers",
+  "dropped_utc": "2026-12-31 22:31"
  },
  {
   "id": "SEA",
@@ -27,7 +43,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 92740,
+  "trending_drops_48h": 91796,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-31 01:12"
  },
@@ -43,7 +59,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 358960,
+  "trending_drops_48h": 344575,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-30 08:09"
  },
@@ -107,7 +123,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 209286,
+  "trending_drops_48h": 202716,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 01:13"
  },
@@ -171,7 +187,7 @@
   "depth_chart_order": 1,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 76566,
+  "trending_drops_48h": 78834,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-27 04:04"
  },
