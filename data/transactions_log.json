@@ -1,5 +1,146 @@
 [
  {
+  "when_utc": "2027-01-01 07:11",
+  "ts": 1798787484.104,
+  "type": "waiver",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Kyren Williams",
+    "pos": "RB",
+    "to": "willy2602"
+   }
+  ],
+  "drops": [
+   {
+    "player": "Eli Raridon",
+    "pos": "TE",
+    "from": "willy2602"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:05",
+  "ts": 1798779919.194,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Kaelon Black",
+    "pos": "RB",
+    "to": "Football team."
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:05",
+  "ts": 1798779901.768,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Brian Robinson Jr.",
+    "pos": "RB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:04",
+  "ts": 1798779875.538,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Emanuel Wilson",
+    "pos": "RB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:03",
+  "ts": 1798779784.166,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Dylan Sampson",
+    "pos": "RB",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:03",
+  "ts": 1798779780.165,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Raheim Sanders",
+    "pos": "RB",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:02",
+  "ts": 1798779775.599,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Devaughn Vele",
+    "pos": "WR",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:02",
+  "ts": 1798779771.672,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "DeMario Douglas",
+    "pos": "WR",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-01 05:02",
+  "ts": 1798779766.417,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "New York Jets",
+    "pos": "DEF",
+    "from": "Nixdicker"
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2026-12-31 22:31",
   "ts": 1798756302.437,
   "type": "free_agent",
