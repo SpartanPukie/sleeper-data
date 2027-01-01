@@ -10,26 +10,10 @@
   "practice": null,
   "depth_chart_order": 1,
   "years_exp": 1,
-  "trending_adds_48h": 64128,
+  "trending_adds_48h": 54384,
   "trending_drops_48h": 0,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-25 01:00"
- },
- {
-  "id": "11435",
-  "name": "Emanuel Wilson",
-  "pos": "RB",
-  "team": "SEA",
-  "injury_status": "Questionable",
-  "injury_body_part": "Shoulder",
-  "injury_notes": null,
-  "practice": null,
-  "depth_chart_order": 2,
-  "years_exp": 3,
-  "trending_adds_48h": 25407,
-  "trending_drops_48h": 242118,
-  "status_in_league": "waivers",
-  "dropped_utc": "2027-01-01 05:04"
  },
  {
   "id": "LAC",
@@ -75,7 +59,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 53264,
+  "trending_drops_48h": 0,
   "status_in_league": "waivers",
   "dropped_utc": "2026-12-31 01:12"
  },
@@ -91,7 +75,7 @@
   "depth_chart_order": null,
   "years_exp": null,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 189620,
+  "trending_drops_48h": 157040,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-30 08:09"
  },
@@ -139,7 +123,7 @@
   "depth_chart_order": 2,
   "years_exp": 4,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 313476,
+  "trending_drops_48h": 277140,
   "status_in_league": "waivers",
   "dropped_utc": "2027-01-01 05:05"
  },
@@ -176,6 +160,22 @@
   "dropped_utc": "2027-01-01 05:03"
  },
  {
+  "id": "11435",
+  "name": "Emanuel Wilson",
+  "pos": "RB",
+  "team": "SEA",
+  "injury_status": "Questionable",
+  "injury_body_part": "Shoulder",
+  "injury_notes": null,
+  "practice": null,
+  "depth_chart_order": 2,
+  "years_exp": 3,
+  "trending_adds_48h": 0,
+  "trending_drops_48h": 244449,
+  "status_in_league": "waivers",
+  "dropped_utc": "2027-01-01 05:04"
+ },
+ {
   "id": "12787",
   "name": "Josh Williams",
   "pos": "RB",
@@ -187,7 +187,7 @@
   "depth_chart_order": 2,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 121230,
+  "trending_drops_48h": 109485,
   "status_in_league": "free_agent",
   "dropped_utc": "2026-12-24 01:13"
  },
@@ -203,7 +203,7 @@
   "depth_chart_order": 3,
   "years_exp": 1,
   "trending_adds_48h": 0,
-  "trending_drops_48h": 155952,
+  "trending_drops_48h": 139040,
   "status_in_league": "waivers",
   "dropped_utc": "2027-01-01 05:03"
  },
