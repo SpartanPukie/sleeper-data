@@ -1,5 +1,65 @@
 [
  {
+  "when_utc": "2027-01-02 01:25",
+  "ts": 1798853109.831,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Jordan James",
+    "pos": "RB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-02 01:24",
+  "ts": 1798853096.395,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Jordan James",
+    "pos": "RB",
+    "to": "Football team."
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-02 01:23",
+  "ts": 1798853034.222,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [],
+  "drops": [
+   {
+    "player": "Woody Marks",
+    "pos": "RB",
+    "from": "Football team."
+   }
+  ],
+  "waiver_bid": null
+ },
+ {
+  "when_utc": "2027-01-02 01:23",
+  "ts": 1798853024.12,
+  "type": "free_agent",
+  "status": "complete",
+  "adds": [
+   {
+    "player": "Woody Marks",
+    "pos": "RB",
+    "to": "Football team."
+   }
+  ],
+  "drops": [],
+  "waiver_bid": null
+ },
+ {
   "when_utc": "2027-01-01 07:11",
   "ts": 1798787484.104,
   "type": "waiver",
